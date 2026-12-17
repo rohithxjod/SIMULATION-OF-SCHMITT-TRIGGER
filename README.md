@@ -32,7 +32,3 @@ Thus the LT-SPICE tool has been studied and Schmitt trigger circuit is simulated
 
 
 
-
-## RESULT :
-
-Thus the LT-SPICE tool has been studied and Schmitt trigger circuit is simulated.
